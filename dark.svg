@@ -411,7 +411,7 @@
         <g transform="translate(0,380.0)" opacity="0">
           <animate attributeName="opacity" begin="2.31s" dur="0.4s" from="0" to="1" fill="freeze"/>
           <text font-family="'JetBrains Mono',monospace" font-size="14.5">
-            <tspan fill="#3B82F6" font-weight="700">Grid.Portfolio</tspan><tspan fill="#7C8CA6">:</tspan><tspan fill="#3A4558"> ............... </tspan><tspan fill="#F1F5F9">muazamshah.github.io/portfolio</tspan>
+            <tspan fill="#3B82F6" font-weight="700">Grid.Portfolio</tspan><tspan fill="#7C8CA6">:</tspan><tspan fill="#3A4558"> ............... </tspan><tspan fill="#F1F5F9">muazamshah.vecel.app</tspan>
           </text>
         </g>
         <g transform="translate(0,405.0)" opacity="0">
